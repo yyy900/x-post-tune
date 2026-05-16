@@ -1,0 +1,26 @@
+{
+  "name": "x-post-tune",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Evaluate and rewrite X (Twitter) posts using a Claude Code skill grounded in the May 2026 xai-org/x-algorithm release. Local-first, file-native, learns your style across calls.",
+  "scripts": {
+    "dev": "next dev -p 4011",
+    "build": "next build",
+    "start": "next start -p 4011",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "^16.2.6",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.5",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "autoprefixer": "10.4.20",
+    "postcss": "8.5.1",
+    "tailwindcss": "3.4.17",
+    "typescript": "5.7.3"
+  }
+}
