@@ -102,7 +102,7 @@ export default function Landing() {
         <h2 className="text-lg mb-6">Install</h2>
         <pre className="text-xs bg-neutral-950 border border-neutral-800 p-4 overflow-x-auto">
 {`# 1. clone
-git clone https://github.com/USER/x-post-tune ~/x-post-tune
+git clone https://github.com/yyy900/x-post-tune ~/x-post-tune
 cd ~/x-post-tune
 
 # 2. install the skill
@@ -122,7 +122,7 @@ npm run dev
       <footer className="text-xs text-muted border-t border-neutral-800 pt-8">
         MIT licensed · contributions welcome ·{" "}
         <a
-          href="https://github.com/USER/x-post-tune"
+          href="https://github.com/yyy900/x-post-tune"
           target="_blank"
           rel="noreferrer"
         >

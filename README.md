@@ -40,7 +40,7 @@ Requirements:
 - Node 20+
 
 ```bash
-git clone https://github.com/USER/x-post-tune
+git clone https://github.com/yyy900/x-post-tune
 cd x-post-tune
 
 # install the skill
